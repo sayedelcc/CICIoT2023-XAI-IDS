@@ -14,11 +14,12 @@ models on two independent datasets: **CICIoT2023** (34 classes) and **Edge-IIoTs
 | `cic_strategies.py` | CICIoT2023: stratified 10-fold CV, Baseline / ClassWeight / RandomOverSampler / SMOTE with RF, XGBoost, MLP; Wilcoxon + Holm |
 | `edge_strategies.py` | Edge-IIoTset: same protocol, six strategies (adds Borderline-SMOTE and ADASYN) |
 | `edge_confusion.py` | Edge-IIoTset: pooled confusion matrices of RF and XGBoost for the rare classes (Fingerprinting, MITM); shows where false positives and false negatives come from (imports code from `edge_strategies.py`) |
+| `extra_methods.py` | Additional methods on both datasets: EasyEnsemble, BalancedBagging, RUSBoost, threshold tuning, soft voting (random forest + XGBoost); Baselines are recomputed as a check; paired Wilcoxon tests with Holm correction (imports data preparation from `edge_strategies.py` and `cic_strategies.py`) |
 | `edge_text_sensitivity.py` | Edge-IIoTset sensitivity analysis: text-valued fields unused (as in the main experiments) vs label-encoded; SMOTE vs SMOTENC; share of synthetic records with unseen category combinations |
 | `edge_cat_check.py`, `edge_cat_check2.py` | Diagnostics: how the text-valued columns of Edge-IIoTset are handled by the preprocessing, and which numeric columns are binary flags or small-integer codes |
 | `xai_eval.py` | Quantitative evaluation of SHAP vs LIME (deletion fidelity, stability, agreement, cost); text-valued columns are handled as in the strategy comparison (`FORCE_NUMERIC_TEXT = True`) |
 | `requirements.txt` | Pinned library versions |
-| `results_cic_strategies/`, `results_edge_strategies/`, `results_edge_confusion/`, `results_edge_text_sensitivity/`, `results_edge_cat_check/`, `results_xai_edge/`, `results_xai_cic/` | Result tables (CSV) and figures produced by the scripts above, one folder per script run |
+| `results_cic_strategies/`, `results_edge_strategies/`, `results_edge_confusion/`, `results_extra_methods_edge/`, `results_extra_methods_cic/`, `results_edge_text_sensitivity/`, `results_edge_cat_check/`, `results_xai_edge/`, `results_xai_cic/` | Result tables (CSV) and figures produced by the scripts above, one folder per script run |
 
 ## Environment
 
@@ -42,6 +43,8 @@ python cic_strategies.py                # ~1 day on a single workstation; resume
 python edge_strategies.py               # ~70 minutes
 python edge_confusion.py                # ~20 minutes; needs edge_strategies.py in the same folder
 python edge_text_sensitivity.py         # about 1 hour; needs edge_strategies.py in the same folder
+python extra_methods.py edge            # about 10 minutes; needs edge_strategies.py and cic_strategies.py in the same folder
+python extra_methods.py cic             # several hours; resumes automatically if interrupted
 python edge_cat_check.py                # seconds; diagnostics for the text-valued columns
 python edge_cat_check2.py               # seconds; diagnostics for the text-valued columns
 python xai_eval.py edge                 # a few minutes
@@ -64,6 +67,10 @@ Set `QUICK_TEST = True` in `xai_eval.py` or `N_FOLDS = 2` in the strategy script
   numeric; the remaining text entries become missing values and are median-imputed. All seven text-valued fields passed this
   rule in every fold of the strategy comparison, so six of them are constant and one is nearly constant: their text content
   is not used (see `edge_cat_check.py`, `edge_cat_check2.py` and `edge_text_sensitivity.py`). The explanation study uses the same handling.
+* **Additional methods (`extra_methods.py`):** EasyEnsemble and RUSBoost use AdaBoost with decision trees of depth 8 (the
+  library default, a decision stump, fails with 15 and 34 classes and is reported as a diagnostic); threshold tuning fits the
+  models on 80 % of the training fold, tunes per-class probability weights for macro-F1 on the remaining 20 %, and applies the
+  weights to the models trained on the whole training fold; soft voting averages the random forest and XGBoost probabilities.
 * **Statistics:** paired Wilcoxon signed-rank test over folds for each strategy vs Baseline, Holm-corrected per metric.
   The folds share training data, so the p-values are approximate.
 * **XAI study:** 5 Random Forests trained on different 80 % subsamples of a capped training pool; explanations are computed for
