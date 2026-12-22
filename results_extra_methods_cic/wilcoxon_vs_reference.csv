@@ -1,0 +1,15 @@
+Strategy,Model,Reference,Metric,Folds,Mean diff,p-value,p-value (Holm),Significant (Holm < 0.05)
+Threshold tuning,Random forest,Baseline / Random forest,Macro F1,10,0.008779596459615135,0.00390625,0.013671875,True
+Threshold tuning,Random forest,Baseline / Random forest,Balanced accuracy,10,0.024887273745592596,0.001953125,0.013671875,True
+Threshold tuning,XGBoost,Baseline / XGBoost,Macro F1,10,-0.002779123657485438,0.083984375,0.083984375,False
+Threshold tuning,XGBoost,Baseline / XGBoost,Balanced accuracy,10,0.0044770972136411345,0.001953125,0.013671875,True
+Soft voting,RF + XGBoost,Baseline / XGBoost,Macro F1,10,0.013196269906208525,0.001953125,0.013671875,True
+Soft voting,RF + XGBoost,Baseline / XGBoost,Balanced accuracy,10,0.002811285166558819,0.001953125,0.013671875,True
+Soft voting + threshold tuning,RF + XGBoost,Baseline / XGBoost,Macro F1,10,0.008390963252927286,0.001953125,0.013671875,True
+Soft voting + threshold tuning,RF + XGBoost,Baseline / XGBoost,Balanced accuracy,10,0.013464247925720086,0.001953125,0.013671875,True
+EasyEnsemble,AdaBoost bags (depth-8 trees),Baseline / XGBoost,Macro F1,10,-0.053967418352736926,0.001953125,0.013671875,True
+EasyEnsemble,AdaBoost bags (depth-8 trees),Baseline / XGBoost,Balanced accuracy,10,0.047560425123665505,0.001953125,0.013671875,True
+BalancedBagging,Decision-tree bags,Baseline / XGBoost,Macro F1,10,-0.06413020304779125,0.001953125,0.013671875,True
+BalancedBagging,Decision-tree bags,Baseline / XGBoost,Balanced accuracy,10,0.041649812953663254,0.001953125,0.013671875,True
+RUSBoost,AdaBoost (depth-8 trees),Baseline / XGBoost,Macro F1,10,-0.08869707663515368,0.001953125,0.013671875,True
+RUSBoost,AdaBoost (depth-8 trees),Baseline / XGBoost,Balanced accuracy,10,0.0010815243068975188,0.845703125,0.845703125,False

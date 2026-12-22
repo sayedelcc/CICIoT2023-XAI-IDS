@@ -1,0 +1,375 @@
+Fold,Strategy,Model,Class,F1
+4,Baseline,Random forest,Backdoor_Malware,0.5168539325842697
+4,Baseline,Random forest,BenignTraffic,0.9130175079973983
+4,Baseline,Random forest,BrowserHijacking,0.5988372093023255
+4,Baseline,Random forest,CommandInjection,0.627906976744186
+4,Baseline,Random forest,DDoS-ACK_Fragmentation,0.9874352580088241
+4,Baseline,Random forest,DDoS-HTTP_Flood,0.9356145880234129
+4,Baseline,Random forest,DDoS-ICMP_Flood,0.9994144693268318
+4,Baseline,Random forest,DDoS-ICMP_Fragmentation,0.9951791053884177
+4,Baseline,Random forest,DDoS-PSHACK_Flood,0.9996120906291215
+4,Baseline,Random forest,DDoS-RSTFINFlood,0.9995658015747385
+4,Baseline,Random forest,DDoS-SYN_Flood,0.9985319613473257
+4,Baseline,Random forest,DDoS-SlowLoris,0.8390292223873205
+4,Baseline,Random forest,DDoS-SynonymousIP_Flood,0.9985994236532403
+4,Baseline,Random forest,DDoS-TCP_Flood,0.9992498216789237
+4,Baseline,Random forest,DDoS-UDP_Flood,0.9987809791950383
+4,Baseline,Random forest,DDoS-UDP_Fragmentation,0.9890853629474287
+4,Baseline,Random forest,DNS_Spoofing,0.7450590075359022
+4,Baseline,Random forest,DictionaryBruteForce,0.5551102204408818
+4,Baseline,Random forest,DoS-HTTP_Flood,0.8931572629051621
+4,Baseline,Random forest,DoS-SYN_Flood,0.9974021015021445
+4,Baseline,Random forest,DoS-TCP_Flood,0.9987670182564188
+4,Baseline,Random forest,DoS-UDP_Flood,0.9979369928440742
+4,Baseline,Random forest,MITM-ArpSpoofing,0.8558980003669051
+4,Baseline,Random forest,Mirai-greeth_flood,0.9978633970590289
+4,Baseline,Random forest,Mirai-greip_flood,0.9964512273604854
+4,Baseline,Random forest,Mirai-udpplain,0.9981708262284917
+4,Baseline,Random forest,Recon-HostDiscovery,0.8301743023145062
+4,Baseline,Random forest,Recon-OSScan,0.5861188228761799
+4,Baseline,Random forest,Recon-PingSweep,0.22608695652173913
+4,Baseline,Random forest,Recon-PortScan,0.6594427244582043
+4,Baseline,Random forest,SqlInjection,0.45936395759717313
+4,Baseline,Random forest,Uploading_Attack,0.125
+4,Baseline,Random forest,VulnerabilityScan,0.7932143901725651
+4,Baseline,Random forest,XSS,0.5374449339207048
+4,Baseline,XGBoost,Backdoor_Malware,0.4663677130044843
+4,Baseline,XGBoost,BenignTraffic,0.9172922376242867
+4,Baseline,XGBoost,BrowserHijacking,0.6539379474940334
+4,Baseline,XGBoost,CommandInjection,0.5187165775401069
+4,Baseline,XGBoost,DDoS-ACK_Fragmentation,0.999275047121937
+4,Baseline,XGBoost,DDoS-HTTP_Flood,0.9844559585492227
+4,Baseline,XGBoost,DDoS-ICMP_Flood,0.9999174912742226
+4,Baseline,XGBoost,DDoS-ICMP_Fragmentation,0.9991459248413861
+4,Baseline,XGBoost,DDoS-PSHACK_Flood,0.9999561629792988
+4,Baseline,XGBoost,DDoS-RSTFINFlood,0.999965824584427
+4,Baseline,XGBoost,DDoS-SYN_Flood,0.9994655773976683
+4,Baseline,XGBoost,DDoS-SlowLoris,0.9900874635568513
+4,Baseline,XGBoost,DDoS-SynonymousIP_Flood,0.9994057500392972
+4,Baseline,XGBoost,DDoS-TCP_Flood,0.9996712315298181
+4,Baseline,XGBoost,DDoS-UDP_Flood,0.9996177506409047
+4,Baseline,XGBoost,DDoS-UDP_Fragmentation,0.9995682832062167
+4,Baseline,XGBoost,DNS_Spoofing,0.7393101482326112
+4,Baseline,XGBoost,DictionaryBruteForce,0.5585585585585585
+4,Baseline,XGBoost,DoS-HTTP_Flood,0.9952226256449456
+4,Baseline,XGBoost,DoS-SYN_Flood,0.9990735316157336
+4,Baseline,XGBoost,DoS-TCP_Flood,0.9993528982393656
+4,Baseline,XGBoost,DoS-UDP_Flood,0.999337706966573
+4,Baseline,XGBoost,MITM-ArpSpoofing,0.8650573436921939
+4,Baseline,XGBoost,Mirai-greeth_flood,0.9992609429252716
+4,Baseline,XGBoost,Mirai-greip_flood,0.9991552192756924
+4,Baseline,XGBoost,Mirai-udpplain,0.9997367157614335
+4,Baseline,XGBoost,Recon-HostDiscovery,0.8368971138172404
+4,Baseline,XGBoost,Recon-OSScan,0.6041395623891188
+4,Baseline,XGBoost,Recon-PingSweep,0.375
+4,Baseline,XGBoost,Recon-PortScan,0.6602697816715338
+4,Baseline,XGBoost,SqlInjection,0.3459915611814346
+4,Baseline,XGBoost,Uploading_Attack,0.03125
+4,Baseline,XGBoost,VulnerabilityScan,0.9930377427629168
+4,Baseline,XGBoost,XSS,0.30962343096234307
+4,Threshold tuning,Random forest,Backdoor_Malware,0.5188284518828452
+4,Threshold tuning,Random forest,BenignTraffic,0.9099313927929128
+4,Threshold tuning,Random forest,BrowserHijacking,0.5107212475633528
+4,Threshold tuning,Random forest,CommandInjection,0.6368715083798883
+4,Threshold tuning,Random forest,DDoS-ACK_Fragmentation,0.9863577617155713
+4,Threshold tuning,Random forest,DDoS-HTTP_Flood,0.960702727693019
+4,Threshold tuning,Random forest,DDoS-ICMP_Flood,0.9994260364457259
+4,Threshold tuning,Random forest,DDoS-ICMP_Fragmentation,0.9958845227570648
+4,Threshold tuning,Random forest,DDoS-PSHACK_Flood,0.9995850916340305
+4,Threshold tuning,Random forest,DDoS-RSTFINFlood,0.9995965867133441
+4,Threshold tuning,Random forest,DDoS-SYN_Flood,0.9985047021836798
+4,Threshold tuning,Random forest,DDoS-SlowLoris,0.9617798060467769
+4,Threshold tuning,Random forest,DDoS-SynonymousIP_Flood,0.9986109832090125
+4,Threshold tuning,Random forest,DDoS-TCP_Flood,0.9992222444242918
+4,Threshold tuning,Random forest,DDoS-UDP_Flood,0.9986377481517763
+4,Threshold tuning,Random forest,DDoS-UDP_Fragmentation,0.9902348401848236
+4,Threshold tuning,Random forest,DNS_Spoofing,0.7667964946445959
+4,Threshold tuning,Random forest,DictionaryBruteForce,0.4463061690784463
+4,Threshold tuning,Random forest,DoS-HTTP_Flood,0.9309728183118741
+4,Threshold tuning,Random forest,DoS-SYN_Flood,0.997570453447302
+4,Threshold tuning,Random forest,DoS-TCP_Flood,0.99899020760296
+4,Threshold tuning,Random forest,DoS-UDP_Flood,0.9975924290641297
+4,Threshold tuning,Random forest,MITM-ArpSpoofing,0.8546549328392774
+4,Threshold tuning,Random forest,Mirai-greeth_flood,0.9978536585365854
+4,Threshold tuning,Random forest,Mirai-greip_flood,0.9965460224141098
+4,Threshold tuning,Random forest,Mirai-udpplain,0.9975557686952755
+4,Threshold tuning,Random forest,Recon-HostDiscovery,0.7965860597439545
+4,Threshold tuning,Random forest,Recon-OSScan,0.6020295879691894
+4,Threshold tuning,Random forest,Recon-PingSweep,0.3076923076923077
+4,Threshold tuning,Random forest,Recon-PortScan,0.5847884682995429
+4,Threshold tuning,Random forest,SqlInjection,0.46285714285714286
+4,Threshold tuning,Random forest,Uploading_Attack,0.3076923076923077
+4,Threshold tuning,Random forest,VulnerabilityScan,0.844139650872818
+4,Threshold tuning,Random forest,XSS,0.5531914893617021
+4,Threshold tuning,XGBoost,Backdoor_Malware,0.4420289855072464
+4,Threshold tuning,XGBoost,BenignTraffic,0.9028742935943541
+4,Threshold tuning,XGBoost,BrowserHijacking,0.680306905370844
+4,Threshold tuning,XGBoost,CommandInjection,0.5159235668789809
+4,Threshold tuning,XGBoost,DDoS-ACK_Fragmentation,0.9992749770409396
+4,Threshold tuning,XGBoost,DDoS-HTTP_Flood,0.9877010406811731
+4,Threshold tuning,XGBoost,DDoS-ICMP_Flood,0.9999194105457058
+4,Threshold tuning,XGBoost,DDoS-ICMP_Fragmentation,0.9991458727350375
+4,Threshold tuning,XGBoost,DDoS-PSHACK_Flood,0.9999494184811382
+4,Threshold tuning,XGBoost,DDoS-RSTFINFlood,0.999965824584427
+4,Threshold tuning,XGBoost,DDoS-SYN_Flood,0.9992814306001587
+4,Threshold tuning,XGBoost,DDoS-SlowLoris,0.994131455399061
+4,Threshold tuning,XGBoost,DDoS-SynonymousIP_Flood,0.9993751461506319
+4,Threshold tuning,XGBoost,DDoS-TCP_Flood,0.9996589453114199
+4,Threshold tuning,XGBoost,DDoS-UDP_Flood,0.9996433011964697
+4,Threshold tuning,XGBoost,DDoS-UDP_Fragmentation,0.9995202916626691
+4,Threshold tuning,XGBoost,DNS_Spoofing,0.7489891135303266
+4,Threshold tuning,XGBoost,DictionaryBruteForce,0.5474254742547425
+4,Threshold tuning,XGBoost,DoS-HTTP_Flood,0.9730941704035875
+4,Threshold tuning,XGBoost,DoS-SYN_Flood,0.9989237203852809
+4,Threshold tuning,XGBoost,DoS-TCP_Flood,0.9993321771542464
+4,Threshold tuning,XGBoost,DoS-UDP_Flood,0.999379158906153
+4,Threshold tuning,XGBoost,MITM-ArpSpoofing,0.8597190756683281
+4,Threshold tuning,XGBoost,Mirai-greeth_flood,0.9992606748782904
+4,Threshold tuning,XGBoost,Mirai-greip_flood,0.9991555914531169
+4,Threshold tuning,XGBoost,Mirai-udpplain,0.9997212327706365
+4,Threshold tuning,XGBoost,Recon-HostDiscovery,0.8116677235256817
+4,Threshold tuning,XGBoost,Recon-OSScan,0.5679881858457344
+4,Threshold tuning,XGBoost,Recon-PingSweep,0.39751552795031053
+4,Threshold tuning,XGBoost,Recon-PortScan,0.5955786736020806
+4,Threshold tuning,XGBoost,SqlInjection,0.32475247524752476
+4,Threshold tuning,XGBoost,Uploading_Attack,0.23008849557522124
+4,Threshold tuning,XGBoost,VulnerabilityScan,0.9908592321755028
+4,Threshold tuning,XGBoost,XSS,0.321285140562249
+4,Soft voting,RF + XGBoost,Backdoor_Malware,0.5578947368421052
+4,Soft voting,RF + XGBoost,BenignTraffic,0.9197657355138087
+4,Soft voting,RF + XGBoost,BrowserHijacking,0.7010309278350515
+4,Soft voting,RF + XGBoost,CommandInjection,0.5617977528089888
+4,Soft voting,RF + XGBoost,DDoS-ACK_Fragmentation,0.9991783867381954
+4,Soft voting,RF + XGBoost,DDoS-HTTP_Flood,0.9867799811142587
+4,Soft voting,RF + XGBoost,DDoS-ICMP_Flood,0.9999078970596136
+4,Soft voting,RF + XGBoost,DDoS-ICMP_Fragmentation,0.9991764526460272
+4,Soft voting,RF + XGBoost,DDoS-PSHACK_Flood,0.9999426746652369
+4,Soft voting,RF + XGBoost,DDoS-RSTFINFlood,0.9999692422311002
+4,Soft voting,RF + XGBoost,DDoS-SYN_Flood,0.9996902791911862
+4,Soft voting,RF + XGBoost,DDoS-SlowLoris,0.9883585564610011
+4,Soft voting,RF + XGBoost,DDoS-SynonymousIP_Flood,0.9997430676192339
+4,Soft voting,RF + XGBoost,DDoS-TCP_Flood,0.9998186986248752
+4,Soft voting,RF + XGBoost,DDoS-UDP_Flood,0.9996304894613046
+4,Soft voting,RF + XGBoost,DDoS-UDP_Fragmentation,0.9993765287036593
+4,Soft voting,RF + XGBoost,DNS_Spoofing,0.7491991172492347
+4,Soft voting,RF + XGBoost,DictionaryBruteForce,0.6144455747711088
+4,Soft voting,RF + XGBoost,DoS-HTTP_Flood,0.9954128440366973
+4,Soft voting,RF + XGBoost,DoS-SYN_Flood,0.9994006347822534
+4,Soft voting,RF + XGBoost,DoS-TCP_Flood,0.9996635697833907
+4,Soft voting,RF + XGBoost,DoS-UDP_Flood,0.9993835490911515
+4,Soft voting,RF + XGBoost,MITM-ArpSpoofing,0.8712030283445665
+4,Soft voting,RF + XGBoost,Mirai-greeth_flood,0.999456150381392
+4,Soft voting,RF + XGBoost,Mirai-greip_flood,0.9993572910736912
+4,Soft voting,RF + XGBoost,Mirai-udpplain,0.9997831877594003
+4,Soft voting,RF + XGBoost,Recon-HostDiscovery,0.8399235912129895
+4,Soft voting,RF + XGBoost,Recon-OSScan,0.6203497242107734
+4,Soft voting,RF + XGBoost,Recon-PingSweep,0.4122137404580153
+4,Soft voting,RF + XGBoost,Recon-PortScan,0.6660175267770204
+4,Soft voting,RF + XGBoost,SqlInjection,0.3981042654028436
+4,Soft voting,RF + XGBoost,Uploading_Attack,0.0784313725490196
+4,Soft voting,RF + XGBoost,VulnerabilityScan,0.9905040175310446
+4,Soft voting,RF + XGBoost,XSS,0.4017467248908297
+4,Soft voting + threshold tuning,RF + XGBoost,Backdoor_Malware,0.5578947368421052
+4,Soft voting + threshold tuning,RF + XGBoost,BenignTraffic,0.9118052673155971
+4,Soft voting + threshold tuning,RF + XGBoost,BrowserHijacking,0.690176322418136
+4,Soft voting + threshold tuning,RF + XGBoost,CommandInjection,0.5285714285714286
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-ACK_Fragmentation,0.9991783867381954
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-HTTP_Flood,0.9890943575154102
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-ICMP_Flood,0.9999232484333086
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-ICMP_Fragmentation,0.9992374096330415
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-PSHACK_Flood,0.9999460469256863
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-RSTFINFlood,0.9999726598544137
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-SYN_Flood,0.9994177712556053
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-SlowLoris,0.9924021040327294
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-SynonymousIP_Flood,0.9995361372113796
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-TCP_Flood,0.9998094769835905
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-UDP_Flood,0.9993013982234098
+4,Soft voting + threshold tuning,RF + XGBoost,DDoS-UDP_Fragmentation,0.9995682003550352
+4,Soft voting + threshold tuning,RF + XGBoost,DNS_Spoofing,0.7316776070921026
+4,Soft voting + threshold tuning,RF + XGBoost,DictionaryBruteForce,0.5830188679245283
+4,Soft voting + threshold tuning,RF + XGBoost,DoS-HTTP_Flood,0.9940828402366864
+4,Soft voting + threshold tuning,RF + XGBoost,DoS-SYN_Flood,0.9993187918091527
+4,Soft voting + threshold tuning,RF + XGBoost,DoS-TCP_Flood,0.9996635697833907
+4,Soft voting + threshold tuning,RF + XGBoost,DoS-UDP_Flood,0.9986935501318932
+4,Soft voting + threshold tuning,RF + XGBoost,MITM-ArpSpoofing,0.8580679978413384
+4,Soft voting + threshold tuning,RF + XGBoost,Mirai-greeth_flood,0.9993724287009275
+4,Soft voting + threshold tuning,RF + XGBoost,Mirai-greip_flood,0.9992838649259076
+4,Soft voting + threshold tuning,RF + XGBoost,Mirai-udpplain,0.9994736516192954
+4,Soft voting + threshold tuning,RF + XGBoost,Recon-HostDiscovery,0.8598281960586155
+4,Soft voting + threshold tuning,RF + XGBoost,Recon-OSScan,0.6364222193581647
+4,Soft voting + threshold tuning,RF + XGBoost,Recon-PingSweep,0.42718446601941745
+4,Soft voting + threshold tuning,RF + XGBoost,Recon-PortScan,0.6313671236322476
+4,Soft voting + threshold tuning,RF + XGBoost,SqlInjection,0.3940677966101695
+4,Soft voting + threshold tuning,RF + XGBoost,Uploading_Attack,0.297029702970297
+4,Soft voting + threshold tuning,RF + XGBoost,VulnerabilityScan,0.9923161361141603
+4,Soft voting + threshold tuning,RF + XGBoost,XSS,0.4444444444444444
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Backdoor_Malware,0.26129032258064516
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),BenignTraffic,0.8865618606654463
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),BrowserHijacking,0.18712029161603888
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),CommandInjection,0.44206773618538325
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-ACK_Fragmentation,0.9923642126494742
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-HTTP_Flood,0.9881572714353387
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-ICMP_Flood,0.9994317854606185
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-ICMP_Fragmentation,0.9995116293266589
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-PSHACK_Flood,0.9996559447352799
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-RSTFINFlood,0.999391328135686
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-SYN_Flood,0.9985054047152949
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-SlowLoris,0.9877551020408163
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-SynonymousIP_Flood,0.9986754458372527
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-TCP_Flood,0.9991147069311069
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-UDP_Flood,0.9986686322619479
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS-UDP_Fragmentation,0.9986078440785368
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DNS_Spoofing,0.7171503097489403
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DictionaryBruteForce,0.3729792147806005
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DoS-HTTP_Flood,0.9876355335742819
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DoS-SYN_Flood,0.99774576906051
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DoS-TCP_Flood,0.9981300471891139
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),DoS-UDP_Flood,0.9982410217079596
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),MITM-ArpSpoofing,0.8321644730521663
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Mirai-greeth_flood,0.9976958203577763
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Mirai-greip_flood,0.9969073303633886
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Mirai-udpplain,0.9985114432797867
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Recon-HostDiscovery,0.8480215827338129
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Recon-OSScan,0.5728920409771474
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Recon-PingSweep,0.04333552199606041
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Recon-PortScan,0.7070131719473122
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),SqlInjection,0.1878453038674033
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),Uploading_Attack,0.029427220178665267
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),VulnerabilityScan,0.9934065934065934
+4,EasyEnsemble,AdaBoost bags (depth-8 trees),XSS,0.13216453135536074
+4,BalancedBagging,Decision-tree bags,Backdoor_Malware,0.1392515230635335
+4,BalancedBagging,Decision-tree bags,BenignTraffic,0.8865287718488136
+4,BalancedBagging,Decision-tree bags,BrowserHijacking,0.15056818181818182
+4,BalancedBagging,Decision-tree bags,CommandInjection,0.2319634703196347
+4,BalancedBagging,Decision-tree bags,DDoS-ACK_Fragmentation,0.991413632656977
+4,BalancedBagging,Decision-tree bags,DDoS-HTTP_Flood,0.867330016583748
+4,BalancedBagging,Decision-tree bags,DDoS-ICMP_Flood,0.9986127660064353
+4,BalancedBagging,Decision-tree bags,DDoS-ICMP_Fragmentation,0.9907137654770576
+4,BalancedBagging,Decision-tree bags,DDoS-PSHACK_Flood,0.9993354002273809
+4,BalancedBagging,Decision-tree bags,DDoS-RSTFINFlood,0.9994392280495394
+4,BalancedBagging,Decision-tree bags,DDoS-SYN_Flood,0.9980158257466178
+4,BalancedBagging,Decision-tree bags,DDoS-SlowLoris,0.9734104046242774
+4,BalancedBagging,Decision-tree bags,DDoS-SynonymousIP_Flood,0.998721468199881
+4,BalancedBagging,Decision-tree bags,DDoS-TCP_Flood,0.9983142289516592
+4,BalancedBagging,Decision-tree bags,DDoS-UDP_Flood,0.9977772049947812
+4,BalancedBagging,Decision-tree bags,DDoS-UDP_Fragmentation,0.9907191471134168
+4,BalancedBagging,Decision-tree bags,DNS_Spoofing,0.6893240303098507
+4,BalancedBagging,Decision-tree bags,DictionaryBruteForce,0.30490018148820325
+4,BalancedBagging,Decision-tree bags,DoS-HTTP_Flood,0.9732479276563677
+4,BalancedBagging,Decision-tree bags,DoS-SYN_Flood,0.9972070844686648
+4,BalancedBagging,Decision-tree bags,DoS-TCP_Flood,0.9972215022549376
+4,BalancedBagging,Decision-tree bags,DoS-UDP_Flood,0.9959990997974544
+4,BalancedBagging,Decision-tree bags,MITM-ArpSpoofing,0.8202247191011236
+4,BalancedBagging,Decision-tree bags,Mirai-greeth_flood,0.9977937890974083
+4,BalancedBagging,Decision-tree bags,Mirai-greip_flood,0.996771471548593
+4,BalancedBagging,Decision-tree bags,Mirai-udpplain,0.9987145136060217
+4,BalancedBagging,Decision-tree bags,Recon-HostDiscovery,0.8337517738238184
+4,BalancedBagging,Decision-tree bags,Recon-OSScan,0.5744410569105691
+4,BalancedBagging,Decision-tree bags,Recon-PingSweep,0.08944281524926687
+4,BalancedBagging,Decision-tree bags,Recon-PortScan,0.6701406982803544
+4,BalancedBagging,Decision-tree bags,SqlInjection,0.27037773359840955
+4,BalancedBagging,Decision-tree bags,Uploading_Attack,0.09980806142034548
+4,BalancedBagging,Decision-tree bags,VulnerabilityScan,0.9843465598835093
+4,BalancedBagging,Decision-tree bags,XSS,0.23591087811271297
+4,RUSBoost,AdaBoost (depth-8 trees),Backdoor_Malware,0.3116279069767442
+4,RUSBoost,AdaBoost (depth-8 trees),BenignTraffic,0.7733440099648561
+4,RUSBoost,AdaBoost (depth-8 trees),BrowserHijacking,0.29539951573849876
+4,RUSBoost,AdaBoost (depth-8 trees),CommandInjection,0.30711610486891383
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-ACK_Fragmentation,0.982619104620541
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-HTTP_Flood,0.9822881761608425
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-ICMP_Flood,0.9993722005809544
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-ICMP_Fragmentation,0.9949819472492504
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-PSHACK_Flood,0.9984653627309124
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-RSTFINFlood,0.9991277966090101
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-SYN_Flood,0.9954799945377577
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-SlowLoris,0.9387296233839235
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-SynonymousIP_Flood,0.9917062801932367
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-TCP_Flood,0.9961197270854154
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-UDP_Flood,0.9980527020991514
+4,RUSBoost,AdaBoost (depth-8 trees),DDoS-UDP_Fragmentation,0.9948905813168804
+4,RUSBoost,AdaBoost (depth-8 trees),DNS_Spoofing,0.5596748368025619
+4,RUSBoost,AdaBoost (depth-8 trees),DictionaryBruteForce,0.10704915165296484
+4,RUSBoost,AdaBoost (depth-8 trees),DoS-HTTP_Flood,0.9716231555051078
+4,RUSBoost,AdaBoost (depth-8 trees),DoS-SYN_Flood,0.9912999327597327
+4,RUSBoost,AdaBoost (depth-8 trees),DoS-TCP_Flood,0.9944100961463462
+4,RUSBoost,AdaBoost (depth-8 trees),DoS-UDP_Flood,0.9972420296325348
+4,RUSBoost,AdaBoost (depth-8 trees),MITM-ArpSpoofing,0.7449122807017544
+4,RUSBoost,AdaBoost (depth-8 trees),Mirai-greeth_flood,0.9976669134802106
+4,RUSBoost,AdaBoost (depth-8 trees),Mirai-greip_flood,0.9965277139865151
+4,RUSBoost,AdaBoost (depth-8 trees),Mirai-udpplain,0.9957855776557859
+4,RUSBoost,AdaBoost (depth-8 trees),Recon-HostDiscovery,0.7020083227790845
+4,RUSBoost,AdaBoost (depth-8 trees),Recon-OSScan,0.3752685605156362
+4,RUSBoost,AdaBoost (depth-8 trees),Recon-PingSweep,0.14035087719298245
+4,RUSBoost,AdaBoost (depth-8 trees),Recon-PortScan,0.5065603293028043
+4,RUSBoost,AdaBoost (depth-8 trees),SqlInjection,0.21635012386457472
+4,RUSBoost,AdaBoost (depth-8 trees),Uploading_Attack,0.28378378378378377
+4,RUSBoost,AdaBoost (depth-8 trees),VulnerabilityScan,0.9690571532580997
+4,RUSBoost,AdaBoost (depth-8 trees),XSS,0.27938671209540034
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Backdoor_Malware,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),BenignTraffic,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),BrowserHijacking,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),CommandInjection,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-ACK_Fragmentation,0.4995306766788975
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-HTTP_Flood,0.03270544400745187
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-ICMP_Flood,0.9951220828898864
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-ICMP_Fragmentation,0.9411695285301234
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-PSHACK_Flood,0.97963137915042
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-RSTFINFlood,0.9992957168645041
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-SYN_Flood,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-SlowLoris,0.020654937983289223
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-SynonymousIP_Flood,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-TCP_Flood,0.02228325210482984
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-UDP_Flood,0.0006313163454929613
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS-UDP_Fragmentation,0.22233856893542758
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DNS_Spoofing,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DictionaryBruteForce,0.006914433880726016
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DoS-HTTP_Flood,0.23216422719322471
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DoS-SYN_Flood,0.33514357769243996
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DoS-TCP_Flood,0.5094931830015738
+4,EasyEnsemble (library default),AdaBoost bags (stumps),DoS-UDP_Flood,0.421148846278843
+4,EasyEnsemble (library default),AdaBoost bags (stumps),MITM-ArpSpoofing,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Mirai-greeth_flood,0.7247286278571501
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Mirai-greip_flood,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Mirai-udpplain,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Recon-HostDiscovery,0.0008024072216649949
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Recon-OSScan,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Recon-PingSweep,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Recon-PortScan,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),SqlInjection,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),Uploading_Attack,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),VulnerabilityScan,0.0
+4,EasyEnsemble (library default),AdaBoost bags (stumps),XSS,0.6297872340425532
+4,RUSBoost (library default),AdaBoost (stumps),Backdoor_Malware,0.0
+4,RUSBoost (library default),AdaBoost (stumps),BenignTraffic,0.0
+4,RUSBoost (library default),AdaBoost (stumps),BrowserHijacking,0.0
+4,RUSBoost (library default),AdaBoost (stumps),CommandInjection,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-ACK_Fragmentation,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-HTTP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-ICMP_Flood,0.9949631880782596
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-ICMP_Fragmentation,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-PSHACK_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-RSTFINFlood,0.9992957168645041
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-SYN_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-SlowLoris,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-SynonymousIP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-TCP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-UDP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DDoS-UDP_Fragmentation,0.12317494746831154
+4,RUSBoost (library default),AdaBoost (stumps),DNS_Spoofing,0.07653611210923464
+4,RUSBoost (library default),AdaBoost (stumps),DictionaryBruteForce,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DoS-HTTP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DoS-SYN_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DoS-TCP_Flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),DoS-UDP_Flood,0.4189740462845086
+4,RUSBoost (library default),AdaBoost (stumps),MITM-ArpSpoofing,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Mirai-greeth_flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Mirai-greip_flood,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Mirai-udpplain,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Recon-HostDiscovery,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Recon-OSScan,0.008046784164297143
+4,RUSBoost (library default),AdaBoost (stumps),Recon-PingSweep,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Recon-PortScan,0.0
+4,RUSBoost (library default),AdaBoost (stumps),SqlInjection,0.0
+4,RUSBoost (library default),AdaBoost (stumps),Uploading_Attack,0.0
+4,RUSBoost (library default),AdaBoost (stumps),VulnerabilityScan,0.0
+4,RUSBoost (library default),AdaBoost (stumps),XSS,0.6297872340425532

@@ -1,0 +1,166 @@
+Fold,Strategy,Model,Class,F1
+3,Baseline,Random forest,Backdoor,0.9482488238369053
+3,Baseline,Random forest,DDoS_HTTP,0.7034802784222738
+3,Baseline,Random forest,DDoS_ICMP,0.9996181748759069
+3,Baseline,Random forest,DDoS_TCP,1.0
+3,Baseline,Random forest,DDoS_UDP,1.0
+3,Baseline,Random forest,Fingerprinting,0.7453416149068323
+3,Baseline,Random forest,MITM,0.9863013698630136
+3,Baseline,Random forest,Normal,0.8376327769347496
+3,Baseline,Random forest,Password,0.6984298863021116
+3,Baseline,Random forest,Port_Scanning,0.926829268292683
+3,Baseline,Random forest,Ransomware,0.9057398630858347
+3,Baseline,Random forest,SQL_injection,0.7243523316062176
+3,Baseline,Random forest,Uploading,0.6304568527918781
+3,Baseline,Random forest,Vulnerability_scanner,0.9626262626262626
+3,Baseline,Random forest,XSS,0.7551820728291316
+3,Baseline,XGBoost,Backdoor,0.9561078794288737
+3,Baseline,XGBoost,DDoS_HTTP,0.6908690869086909
+3,Baseline,XGBoost,DDoS_ICMP,0.9969395562356542
+3,Baseline,XGBoost,DDoS_TCP,1.0
+3,Baseline,XGBoost,DDoS_UDP,0.9996552912788693
+3,Baseline,XGBoost,Fingerprinting,0.7785234899328859
+3,Baseline,XGBoost,MITM,1.0
+3,Baseline,XGBoost,Normal,0.8620287602020987
+3,Baseline,XGBoost,Password,0.7982456140350878
+3,Baseline,XGBoost,Port_Scanning,0.9299895506792059
+3,Baseline,XGBoost,Ransomware,0.9330406147091108
+3,Baseline,XGBoost,SQL_injection,0.781769436997319
+3,Baseline,XGBoost,Uploading,0.7197740112994351
+3,Baseline,XGBoost,Vulnerability_scanner,0.9762985375693394
+3,Baseline,XGBoost,XSS,0.844626168224299
+3,Threshold tuning,Random forest,Backdoor,0.9525316455696202
+3,Threshold tuning,Random forest,DDoS_HTTP,0.6965998256320837
+3,Threshold tuning,Random forest,DDoS_ICMP,0.9996181748759069
+3,Threshold tuning,Random forest,DDoS_TCP,1.0
+3,Threshold tuning,Random forest,DDoS_UDP,1.0
+3,Threshold tuning,Random forest,Fingerprinting,0.7866666666666666
+3,Threshold tuning,Random forest,MITM,1.0
+3,Threshold tuning,Random forest,Normal,0.8380242311276794
+3,Threshold tuning,Random forest,Password,0.7242647058823529
+3,Threshold tuning,Random forest,Port_Scanning,0.9295774647887324
+3,Threshold tuning,Random forest,Ransomware,0.9218151995626025
+3,Threshold tuning,Random forest,SQL_injection,0.7389162561576355
+3,Threshold tuning,Random forest,Uploading,0.6117542297417632
+3,Threshold tuning,Random forest,Vulnerability_scanner,0.9618090452261306
+3,Threshold tuning,Random forest,XSS,0.7828191167574108
+3,Threshold tuning,XGBoost,Backdoor,0.9556025369978859
+3,Threshold tuning,XGBoost,DDoS_HTTP,0.6862951279355065
+3,Threshold tuning,XGBoost,DDoS_ICMP,0.9973210868733257
+3,Threshold tuning,XGBoost,DDoS_TCP,1.0
+3,Threshold tuning,XGBoost,DDoS_UDP,1.0
+3,Threshold tuning,XGBoost,Fingerprinting,0.7866666666666666
+3,Threshold tuning,XGBoost,MITM,1.0
+3,Threshold tuning,XGBoost,Normal,0.8526354862657758
+3,Threshold tuning,XGBoost,Password,0.8294663573085846
+3,Threshold tuning,XGBoost,Port_Scanning,0.9305483028720627
+3,Threshold tuning,XGBoost,Ransomware,0.9316427783902976
+3,Threshold tuning,XGBoost,SQL_injection,0.7909669947886508
+3,Threshold tuning,XGBoost,Uploading,0.7336448598130841
+3,Threshold tuning,XGBoost,Vulnerability_scanner,0.9751142712036567
+3,Threshold tuning,XGBoost,XSS,0.8500903070439494
+3,Soft voting,RF + XGBoost,Backdoor,0.9475890985324947
+3,Soft voting,RF + XGBoost,DDoS_HTTP,0.7232613908872901
+3,Soft voting,RF + XGBoost,DDoS_ICMP,0.9992360580595875
+3,Soft voting,RF + XGBoost,DDoS_TCP,1.0
+3,Soft voting,RF + XGBoost,DDoS_UDP,1.0
+3,Soft voting,RF + XGBoost,Fingerprinting,0.7453416149068323
+3,Soft voting,RF + XGBoost,MITM,1.0
+3,Soft voting,RF + XGBoost,Normal,0.8547829427583558
+3,Soft voting,RF + XGBoost,Password,0.7697095435684648
+3,Soft voting,RF + XGBoost,Port_Scanning,0.9319371727748691
+3,Soft voting,RF + XGBoost,Ransomware,0.9099627064464572
+3,Soft voting,RF + XGBoost,SQL_injection,0.7520491803278688
+3,Soft voting,RF + XGBoost,Uploading,0.6895854398382204
+3,Soft voting,RF + XGBoost,Vulnerability_scanner,0.9723479135243841
+3,Soft voting,RF + XGBoost,XSS,0.8106312292358804
+3,Soft voting + threshold tuning,RF + XGBoost,Backdoor,0.9561078794288737
+3,Soft voting + threshold tuning,RF + XGBoost,DDoS_HTTP,0.6953010279001468
+3,Soft voting + threshold tuning,RF + XGBoost,DDoS_ICMP,0.9996181748759069
+3,Soft voting + threshold tuning,RF + XGBoost,DDoS_TCP,1.0
+3,Soft voting + threshold tuning,RF + XGBoost,DDoS_UDP,1.0
+3,Soft voting + threshold tuning,RF + XGBoost,Fingerprinting,0.8194444444444444
+3,Soft voting + threshold tuning,RF + XGBoost,MITM,1.0
+3,Soft voting + threshold tuning,RF + XGBoost,Normal,0.8374027853138
+3,Soft voting + threshold tuning,RF + XGBoost,Password,0.8157589803012746
+3,Soft voting + threshold tuning,RF + XGBoost,Port_Scanning,0.9315211709357031
+3,Soft voting + threshold tuning,RF + XGBoost,Ransomware,0.9317180616740088
+3,Soft voting + threshold tuning,RF + XGBoost,SQL_injection,0.7752212389380531
+3,Soft voting + threshold tuning,RF + XGBoost,Uploading,0.7314218841427735
+3,Soft voting + threshold tuning,RF + XGBoost,Vulnerability_scanner,0.9741772151898734
+3,Soft voting + threshold tuning,RF + XGBoost,XSS,0.8491353607632678
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Backdoor,0.954954954954955
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS_HTTP,0.6639276910435498
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS_ICMP,0.9954022988505747
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS_TCP,1.0
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),DDoS_UDP,0.9993103448275862
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Fingerprinting,0.37462235649546827
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),MITM,0.972972972972973
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Normal,0.8798175598631699
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Password,0.643160577740017
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Port_Scanning,0.921443736730361
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Ransomware,0.931129476584022
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),SQL_injection,0.7120158887785502
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Uploading,0.6404092071611254
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),Vulnerability_scanner,0.9412365866121615
+3,EasyEnsemble,AdaBoost bags (depth-8 trees),XSS,0.7597765363128491
+3,BalancedBagging,Decision-tree bags,Backdoor,0.9394572025052192
+3,BalancedBagging,Decision-tree bags,DDoS_HTTP,0.6697912228376651
+3,BalancedBagging,Decision-tree bags,DDoS_ICMP,0.9969442322383499
+3,BalancedBagging,Decision-tree bags,DDoS_TCP,1.0
+3,BalancedBagging,Decision-tree bags,DDoS_UDP,0.9986197377501725
+3,BalancedBagging,Decision-tree bags,Fingerprinting,0.3575418994413408
+3,BalancedBagging,Decision-tree bags,MITM,0.972972972972973
+3,BalancedBagging,Decision-tree bags,Normal,0.8747003704510786
+3,BalancedBagging,Decision-tree bags,Password,0.6882865440464666
+3,BalancedBagging,Decision-tree bags,Port_Scanning,0.9137653990358865
+3,BalancedBagging,Decision-tree bags,Ransomware,0.9120345385860766
+3,BalancedBagging,Decision-tree bags,SQL_injection,0.7158634538152611
+3,BalancedBagging,Decision-tree bags,Uploading,0.6208271051320379
+3,BalancedBagging,Decision-tree bags,Vulnerability_scanner,0.9592668024439919
+3,BalancedBagging,Decision-tree bags,XSS,0.7398153177620859
+3,RUSBoost,AdaBoost (depth-8 trees),Backdoor,0.9382459782044629
+3,RUSBoost,AdaBoost (depth-8 trees),DDoS_HTTP,0.6153846153846154
+3,RUSBoost,AdaBoost (depth-8 trees),DDoS_ICMP,0.996937212863706
+3,RUSBoost,AdaBoost (depth-8 trees),DDoS_TCP,0.9800995024875622
+3,RUSBoost,AdaBoost (depth-8 trees),DDoS_UDP,0.9996552912788693
+3,RUSBoost,AdaBoost (depth-8 trees),Fingerprinting,0.45018450184501846
+3,RUSBoost,AdaBoost (depth-8 trees),MITM,1.0
+3,RUSBoost,AdaBoost (depth-8 trees),Normal,0.8201764306717937
+3,RUSBoost,AdaBoost (depth-8 trees),Password,0.6102538576406172
+3,RUSBoost,AdaBoost (depth-8 trees),Port_Scanning,0.8762012436404748
+3,RUSBoost,AdaBoost (depth-8 trees),Ransomware,0.9101731601731602
+3,RUSBoost,AdaBoost (depth-8 trees),SQL_injection,0.6398879028491359
+3,RUSBoost,AdaBoost (depth-8 trees),Uploading,0.5134302069572876
+3,RUSBoost,AdaBoost (depth-8 trees),Vulnerability_scanner,0.9259259259259259
+3,RUSBoost,AdaBoost (depth-8 trees),XSS,0.6120996441281139
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Backdoor,0.5707565660525284
+3,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS_HTTP,0.0
+3,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS_ICMP,0.9915902140672783
+3,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS_TCP,0.09874326750448834
+3,EasyEnsemble (library default),AdaBoost bags (stumps),DDoS_UDP,0.9965421853388658
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Fingerprinting,0.7283950617283951
+3,EasyEnsemble (library default),AdaBoost bags (stumps),MITM,0.9714285714285714
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Normal,0.3654801324503311
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Password,0.0
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Port_Scanning,0.5109840505567258
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Ransomware,0.046753246753246755
+3,EasyEnsemble (library default),AdaBoost bags (stumps),SQL_injection,0.0
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Uploading,0.0
+3,EasyEnsemble (library default),AdaBoost bags (stumps),Vulnerability_scanner,0.8555917480998915
+3,EasyEnsemble (library default),AdaBoost bags (stumps),XSS,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Backdoor,0.0
+3,RUSBoost (library default),AdaBoost (stumps),DDoS_HTTP,0.14156545209176788
+3,RUSBoost (library default),AdaBoost (stumps),DDoS_ICMP,0.9459949256977166
+3,RUSBoost (library default),AdaBoost (stumps),DDoS_TCP,0.0
+3,RUSBoost (library default),AdaBoost (stumps),DDoS_UDP,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Fingerprinting,0.0
+3,RUSBoost (library default),AdaBoost (stumps),MITM,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Normal,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Password,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Port_Scanning,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Ransomware,0.0
+3,RUSBoost (library default),AdaBoost (stumps),SQL_injection,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Uploading,0.0
+3,RUSBoost (library default),AdaBoost (stumps),Vulnerability_scanner,0.0
+3,RUSBoost (library default),AdaBoost (stumps),XSS,0.0
