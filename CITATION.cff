@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or the result tables, please cite them as below."
 type: software
-title: "Code and results for: Rebalancing and Explanation Validity in Multi-Class IoT Intrusion Detection: A Controlled Multi-Dataset Evaluation"
+title: "Code and results for: Rebalancing and Explanation Fidelity  in Multi-Class IoT Intrusion Detection: A Controlled Multi-Dataset Evaluation"
 authors:
   - given-names: "Elsayed Osama"
     family-names: "Elcc"
