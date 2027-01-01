@@ -1,5 +1,4 @@
-# Class-imbalance handling and explainability for multi-class IoT intrusion detection
-
+# Rebalancing and Explanation Fidelity in Multi-Class IoT Intrusion Detection: A Controlled Multi-Dataset Evaluation
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24504226.svg)](https://doi.org/10.5281/zenodo.24504226)
 
 Code accompanying the study of imbalance-handling strategies (class weighting, random oversampling, SMOTE,
